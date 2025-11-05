@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pac.css">
+    <title>Document</title>
+  </head>
+  <body> 
+    <header> 
+      <nav class="navbar">
+        <div class="logo">Shape<span>Calc</span></div>
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/calculator">Calculator</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section class="calc-page">
+      <div class="calc-container">
+        <h1>Circle Area Calculator</h1>
+        <form class="calc-form" action="/csa-answer" method="post">
+          <label for="radius">Enter the radius (cm):</label>
+          <input id="radius" type="number" step="any" name="radius" placeholder="e.g. 7" required>
+          <button class="btn" type="submit">Calculate</button>
+        </form>
+      </div>
+    </section>
+    <footer> 
+      <p>© 2025 ShapeCalc. All rights reserved.    </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+extends ../layout/layout.pug 
+
+block content
+      section.calculator-section
+        h1 Select a Shape
+        p Choose a shape to calculate its Area or Perimeter.
+        .shapes-grid
+          //  Square 
+          .shape-card
+            img.shape-img(src='/images/square-shape-svgrepo-com.svg' alt='Square')
+            h2 Square
+            .btn-group
+              a.btn(href='/square-area') Area
+              a.btn(href='/square-perimeter') Perimeter
+          //  Circle 
+          .shape-card
+            img.shape-img(src='/images/circle-svgrepo-com.svg' alt='Circle')
+            h2 Circle
+            .btn-group
+              a.btn(href='/circle-area') Area
+              a.btn(href='/circle-perimeter') Perimeter
+          //  Triangle 
+          .shape-card
+            img.shape-img(src='/images/triangle-ruler-svgrepo-com.svg' alt='Triangle')
+            h2 Triangle
+            .btn-group
+              a.btn(href='/triangle-area') Area
+              a.btn(href='/triangle-perimeter') Perimeter
+          //  Trapezium 
+          .shape-card
+            img.shape-img(src='/images/svgviewer-output.svg' alt='Trapezium')
+            h2 Trapezium
+            .btn-group
+              a.btn(href='/trapezium-area') Area
+              a.btn(href='/trapezium-perimeter') Perimeter

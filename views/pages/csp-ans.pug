@@ -1,0 +1,11 @@
+extends ../layout/layout.pug
+
+block content
+      section.calc-page
+        .calc-container
+          h1 Circle Perimeter Result
+          .result-box
+            h2
+              | Perimeter: 
+              span#perimeter #{cspResultFixed} cm
+          a.btn(href='/calculator') Back to Select a Shape

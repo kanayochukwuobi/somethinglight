@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pac.css">
+    <title>Document</title>
+  </head>
+  <body> 
+    <header> 
+      <nav class="navbar">
+        <div class="logo">Shape<span>Calc</span></div>
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/calculator">Calculator</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section class="calc-page">
+      <div class="calc-container">
+        <h1>Trapezium Perimeter Calculator</h1>
+        <form class="calc-form" action="/trpsp-answer" method="post">
+          <label for="side1">Enter side A (cm):</label>
+          <input id="side1" type="number" step="any" name="side1" placeholder="e.g. 8" required>
+          <label for="side2">Enter side B (cm):</label>
+          <input id="side2" type="number" step="any" name="side2" placeholder="e.g. 10" required>
+          <label for="side3">Enter side C (cm):</label>
+          <input id="side3" type="number" step="any" name="side3" placeholder="e.g. 6" required>
+          <label for="side4">Enter side D (cm):</label>
+          <input id="side4" type="number" step="any" name="side4" placeholder="e.g. 9" required>
+          <button class="btn" type="submit">Calculate</button>
+        </form>
+      </div>
+    </section>
+    <footer> 
+      <p>© 2025 ShapeCalc. All rights reserved.    </p>
+    </footer>
+  </body>
+</html>

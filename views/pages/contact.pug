@@ -1,0 +1,16 @@
+extends ../layout/second_layout.pug
+
+block content
+  .container
+  h2.text-center.text-primary Contact Us
+  form.mt-4.mx-auto(style='max-width: 500px;')
+    .mb-3
+      label.form-label(for='name') Name
+      input#name.form-control(type='text' placeholder='Enter your name')
+    .mb-3
+      label.form-label(for='email') Email
+      input#email.form-control(type='email' placeholder='Enter your email')
+    .mb-3
+      label.form-label(for='message') Message
+      textarea#message.form-control(rows='4' placeholder='Type your message here...')
+    button.btn.btn-primary.mt-2.w-100(type='submit') Send Message

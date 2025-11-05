@@ -1,0 +1,531 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f8f8f8;
+  color: #222;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background-color: #111;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #ffb400;
+}
+
+/* Hero Section */
+.hero {
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  background-image: url("/images/many_cars.png"); /* Add your background image */
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  max-width: 600px;
+  margin: 0 auto;
+  background: rgba(43, 43, 43, 0.5);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.hero-content:hover {
+  background: rgba(43, 43, 43, 0.7);
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background-color: #ffb400;
+  color: #111;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffc93c;
+}
+
+/* Featured Cars */
+.featured {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.featured h2 {
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.car-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+}
+
+.car-image {
+  background-color: #ddd; /* placeholder */
+  height: 180px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.car-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.car-card p {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.btn-small {
+  background-color: #111;
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-small:hover {
+  background-color: #ffb400;
+  color: #111;
+}
+
+/* Why Choose Us */
+.why-us {
+  background-color: #fff;
+  padding: 70px 40px;
+  text-align: center;
+}
+
+.why-us h2 {
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+.why-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.why-card {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 30px;
+  max-width: 300px;
+  transition: transform 0.3s;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+}
+
+.why-card h3 {
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  margin-top: 50px;
+}
+
+footer p {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+/* Contact Page */
+.contact-section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.contact-section h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.contact-subtitle {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 50px;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.contact-form, .contact-info {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 30px;
+  flex: 1 1 320px;
+  max-width: 500px;
+}
+
+/* Contact Form */
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.contact-form label {
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ffb400;
+  outline: none;
+}
+
+.contact-form button {
+  background-color: #111;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #ffb400;
+  color: #111;
+}
+
+/* Contact Info */
+.contact-info h2 {
+  margin-top: 20px;
+  color: #111;
+  font-size: 18px;
+}
+
+.contact-info p {
+  color: #555;
+  margin: 6px 0 12px;
+  line-height: 1.5;
+}
+
+/* Map Section */
+.map {
+  margin-top: 30px;
+}
+
+.map-placeholder {
+  background-color: #ddd;
+  height: 300px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #555;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-section {
+    padding: 40px 20px;
+  }
+
+  .contact-form, .contact-info {
+    max-width: 90%;
+  }
+}
+
+/* Register Page */
+.register-section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.register-section h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.register-subtitle {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.register-container {
+  display: flex;
+  justify-content: center;
+}
+
+.register-form {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+}
+
+.register-form label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.register-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.register-form input:focus {
+  border-color: #ffb400;
+  outline: none;
+}
+
+.register-form button {
+  width: 100%;
+  background-color: #111;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-form button:hover {
+  background-color: #ffb400;
+  color: #111;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #ffb400;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .register-section {
+    padding: 40px 20px;
+  }
+
+  .register-form {
+    padding: 30px 20px;
+  }
+}
+
+/* About Page */
+.about-section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.about-intro {
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+.about-intro h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.about-intro p {
+  font-size: 17px;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Mission & Vision */
+.mission-vision {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.mv-box {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 30px;
+  max-width: 400px;
+  flex: 1 1 300px;
+}
+
+.mv-box h2 {
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.mv-box p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Team Section */
+.team-section {
+  text-align: center;
+}
+
+.team-section h2 {
+  margin-bottom: 40px;
+  font-size: 28px;
+}
+
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.team-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 25px;
+  width: 250px;
+  transition: transform 0.3s;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-image {
+  background-color: #ddd;
+  height: 180px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.team-card h3 {
+  margin-bottom: 5px;
+}
+
+.team-card p {
+  color: #777;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-section {
+    padding: 40px 20px;
+  }
+
+  .mission-vision {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}

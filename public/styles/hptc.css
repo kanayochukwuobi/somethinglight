@@ -1,0 +1,169 @@
+/* === GLOBAL SETTINGS === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f0f4ff 0%, #eaf6ff 40%, #ffffff 100%);
+  color: #1c1c1c;
+  display: flex;
+  flex-direction: column;
+}
+
+/* === NAVBAR === */
+.navbar {
+  background: rgba(20, 20, 50, 0.95);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.4);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: #fff !important;
+  letter-spacing: 0.7px;
+}
+
+.nav-link {
+  color: #d3d3d3 !important;
+  margin-left: 15px;
+  position: relative;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #00bcd4 !important;
+  transform: translateY(-2px);
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background: #00bcd4;
+  transition: width 0.3s;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* === CONTENT AREA === */
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 120px 20px 60px;
+  text-align: center;
+}
+
+/* === HEADERS === */
+h1, h2 {
+  font-weight: 700;
+  background: linear-gradient(90deg, #0078ff, #00c2ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 25px;
+}
+
+/* === TEAM CARDS === */
+.card {
+  border: none;
+  margin-bottom: 1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  transition: all 0.35s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 20px 35px rgba(0, 188, 212, 0.25);
+}
+
+/* === PROJECTS TABLE === */
+.table {
+  border-radius: 15px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 5px 20px rgba(0, 188, 212, 0.15);
+}
+
+
+.table thead {
+  background: linear-gradient(90deg, #0078ff, #00c2ff);
+  color: #fff;
+}
+
+/* === CONTACT FORM === */
+form {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+form input,
+form textarea {
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  padding: 12px;
+  transition: 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #00bcd4;
+  box-shadow: 0 0 10px rgba(0, 188, 212, 0.4);
+}
+
+button.btn {
+  background: linear-gradient(135deg, #0078ff, #00c2ff);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 10px 20px;
+  transition: 0.4s ease;
+}
+
+button.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 188, 212, 0.4);
+}
+
+/* === FOOTER === */
+footer {
+  width: 100%;
+  background: #0f172a;
+  color: #ccc;
+  text-align: center;
+  padding: 20px 10px;
+  position:fixed;
+  left: 0;
+  bottom: 0;
+  font-size: 0.9rem;
+  margin-top: auto;
+  /* align-self: bottom; */
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  h1, h2 { font-size: 1.6rem; }
+  .navbar-nav { text-align: center; }
+  .card { margin-bottom: 20px; }
+}

@@ -1,0 +1,12 @@
+header 
+    nav.navbar
+        .logo
+          | Shape
+          span Calc
+        ul.nav-links
+          li
+            a(class =(activePage === "home"? "active" : ""), href='/') Home
+          li
+            a(class =(activePage === "abus"? "active" : ""), href='/about') About Us
+          li
+            a(class =(activePage === "calculator"? "active" : ""), href='/calculator') Calculator

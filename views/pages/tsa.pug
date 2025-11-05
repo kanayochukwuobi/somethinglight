@@ -1,0 +1,12 @@
+extends ../layout/layout.pug
+
+block content
+  section.calc-page
+    .calc-container
+      h1 Triangle Area Calculator
+      form(action="/tsa-answer" method="post").calc-form
+        label(for='base') Enter the base (cm):
+        input#base(type='number' step="any" name='base' placeholder='e.g. 10' required)
+        label(for='height') Enter the height (cm):
+        input#height(type='number' step="any" name='height' placeholder='e.g. 6' required)
+        button.btn(type='submit') Calculate

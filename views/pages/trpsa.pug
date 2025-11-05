@@ -1,0 +1,14 @@
+extends ../layout/layout.pug
+
+block content
+    section.calc-page
+        .calc-container
+          h1 Trapezium Area Calculator
+          form(action="/trpsa-answer", method="post").calc-form
+            label(for='base1') Enter the first base (cm):
+            input#base1(type='number' step="any" name='base1' placeholder='e.g. 8' required)
+            label(for='base2') Enter the second base (cm):
+            input#base2(type='number' step="any" name='base2' placeholder='e.g. 12' required)
+            label(for='height') Enter the height (cm):
+            input#height(type='number' step="any" name='height' placeholder='e.g. 5' required)
+            button.btn(type='submit') Calculate

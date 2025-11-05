@@ -1,0 +1,16 @@
+extends ../layout/layout.pug
+
+block content
+      section.calc-page
+        .calc-container
+          h1 Trapezium Perimeter Calculator
+          form(action="/trpsp-answer" method="post").calc-form
+            label(for='side1') Enter side A (cm):
+            input#side1(type='number' step="any" name='side1' placeholder='e.g. 8' required)
+            label(for='side2') Enter side B (cm):
+            input#side2(type='number' step="any" name='side2' placeholder='e.g. 10' required)
+            label(for='side3') Enter side C (cm):
+            input#side3(type='number' step="any" name='side3' placeholder='e.g. 6' required)
+            label(for='side4') Enter side D (cm):
+            input#side4(type='number' step="any" name='side4' placeholder='e.g. 9' required)
+            button.btn(type='submit') Calculate

@@ -1,0 +1,27 @@
+meta(charset='UTF-8')
+meta(name='viewport' content='width=device-width,initial-scale=1')
+title Register
+link(rel='stylesheet' href='form.css')
+.register-container
+  h2 Create Account
+  form(action='/login' method='post')
+    label(for='name') Full Name
+    input#name(type='text' name='name' placeholder='Enter your full name' required)
+    label(for='phone') Phone Number
+    input#phone(type='tel' name='phone' placeholder='Enter your phone number' required)
+    label Gender
+    .gender-group
+      input#male(type='radio' name='gender' value='male' required)
+      label(for='male') Male
+      input#female(type='radio' name='gender' value='female')
+      label(for='female') Female
+      input#gay(type='radio' name='gender' value='gay')
+      label(for='gay') Gay
+    label(for='email') Email Address
+    input#email(type='email' name='email' placeholder='Enter your email' required)
+    label(for='password') Password
+    input#password(type='password' name='password' placeholder='Enter your password' required)
+    button(type='submit') Register
+    p
+      | Already have an account? 
+      a(href='login.html') Login

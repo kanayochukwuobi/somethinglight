@@ -1,0 +1,11 @@
+extends ../layout/layout.pug
+
+block content
+      section.calc-page
+        .calc-container
+          h1 Square Area Result
+          .result-box
+            h2
+              | Area: 
+              span#area #{sqsaResultFixed} cm²
+          a.btn(href='/calculator') Back to Select a Shape

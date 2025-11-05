@@ -1,0 +1,10 @@
+extends ../layout/layout.pug
+
+block content
+      section.calc-page
+        .calc-container
+          h1 Circle Area Calculator
+          form(action="/csa-answer" method="post").calc-form
+            label(for='radius') Enter the radius (cm):
+            input#radius(type='number' step="any" name='radius' placeholder='e.g. 7' required)
+            button.btn(type='submit') Calculate
